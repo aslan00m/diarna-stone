@@ -12,12 +12,34 @@ const { title, description, image, canonical, schema, type, noindex } = Astro.pr
 // Base.astro must not repeat the company name when the title already carries it:
 // "خدماتنا | ديارنا الحديثة" appended to a title that ends in "ديارنا الحديثة"
 // reads as a stutter and Google truncates it anyway.
-const hasName = (s) => !!s && s.replace(/\s/g, '').includes(COMPANY.name.replace(/\s/g, ''));
-const pageTitle = title
-  ? hasName(title)
-    ? title
-    : `${title} | ${COMPANY.name}`
-  : `${COMPANY.name} — ${COMPANY.tagline}`;
+const BRAND = 'ديارنا الحديثة';
+const hasName = (s) => !!s && s.replace(/\s/g, '').includes('ديارنا');
+// Keep the final <title> within ~65 characters: add the short brand once,
+// drop a trailing "(English name)" first if needed, then drop the brand.
+const buildTitle = (t) => {
+  if (hasName(t)) return t;
+  let full = `${t} | ${BRAND}`;
+  if (full.length <= 65) return full;
+  const noEn = t.replace(/\s*\([^)]*\)\s*$/, '').trim();
+  full = `${noEn} | ${BRAND}`;
+  if (full.length <= 65) return full;
+  return noEn;
+};
+const pageTitle = title ? buildTitle(title) : `${COMPANY.name} — ${COMPANY.tagline}`;
+
+// Meta description: 70-160 characters. Short ones get a short, honest tail
+// naming the company and its service cities; long ones are cut at a word.
+const TAIL = ' ديارنا الحديثة: رخام وحجر طبيعي وتركيب في المدينة المنورة والرياض.';
+const fitDesc = (d) => {
+  let x = (d || COMPANY.description).trim();
+  if (x.length < 70) x = `${x.replace(/[.\s]+$/, '')}.${TAIL}`;
+  if (x.length > 160) {
+    const c = x.slice(0, 155);
+    x = c.slice(0, c.lastIndexOf(' ')).replace(/[\s،:.-]+$/, '') + '.';
+  }
+  return x;
+};
+const metaDesc = fitDesc(description);
 
 // Absolute URL of the current page. `canonical` overrides it (used by /stones/,
 // which delegates to its /products/ twin so the two never compete).
@@ -55,14 +77,14 @@ const ogImage = image ? (image.startsWith('http') ? image : abs(image)) : abs('/
     </script>
 
     <title>{pageTitle}</title>
-    <meta name="description" content={description || COMPANY.description} />
+    <meta name="description" content={metaDesc} />
     <link rel="canonical" href={canonicalUrl} />
     {
       noindex && <meta name="robots" content="noindex, follow" />
     }
 
     <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description || COMPANY.description} />
+    <meta property="og:description" content={metaDesc} />
     <meta property="og:type" content={type || 'website'} />
     <meta property="og:locale" content="ar_SA" />
     <meta property="og:site_name" content={COMPANY.name} />
@@ -72,7 +94,7 @@ const ogImage = image ? (image.startsWith('http') ? image : abs(image)) : abs('/
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
-    <meta name="twitter:description" content={description || COMPANY.description} />
+    <meta name="twitter:description" content={metaDesc} />
     <meta name="twitter:image" content={ogImage} />
 
     <link rel="icon" href={url("/favicon.svg")} type="image/svg+xml" />

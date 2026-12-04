@@ -96,7 +96,8 @@ for (const g of GALLERY) entries.push([`/sinks-gallery/${g.slug}/`, DATE_SINKS, 
 // The [slug].astro page only prerenders stones with multi === true, so every
 // other stone would be a 404. Including only multi:true avoids dead URLs.
 // All stone pages canonical to their /products/ twin, so priority is low.
-for (const s of STONES.filter((s) => s.multi)) entries.push([`/stones/${s.slug}/`, DATE_STONES, 0.5, 'monthly']);
+// /stones/ pages canonical to /products/, so they are left out of the sitemap.
+// for (const s of STONES.filter((s) => s.multi)) entries.push([`/stones/${s.slug}/`, DATE_STONES, 0.5, 'monthly']);
 
 const base = ('https://dyarnaa.com' + BASE).replace(/\/$/, '');
 

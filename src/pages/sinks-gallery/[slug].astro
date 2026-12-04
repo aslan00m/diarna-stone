@@ -56,9 +56,9 @@ const schemaJson = graph([
 
 <Base
   noindex={isAggregator}
-  title={entry ? `${entry.name} — معرض المغاسل` : "معرض المغاسل الحجرية — صور حقيقية"}
+  title={entry ? `مغسلة ${entry.name} رقم ${Number(entry.slug.replace(/\D/g, ''))} | معرض المغاسل` : "معرض المغاسل الحجرية — صور حقيقية"}
   description={entry
-    ? entry.description_ar
+    ? `مغسلة حجرية رقم ${Number(entry.slug.replace(/\D/g, ''))}: ${entry.description_ar}. نفّذناها في المدينة المنورة والرياض.`
     : `معرض صور حقيقية لمغاسل حجرية نفّذناها — ${GALLERY.length} نموذجاً بألوان وخامات مختلفة.`}
   canonical={gPath}
   schema={schemaJson}
