@@ -5,6 +5,7 @@ import PRODUCTS from '../../data/products.js';
 import { ORIGINS, CATEGORIES } from '../../data/company.js';
 import { url } from '../../data/urls.js';
 import { graph, breadcrumb } from '../../data/schema.js';
+import GUIDES from '../../data/origin-guides.js';
 
 export function getStaticPaths() {
   const used = new Set(PRODUCTS.map((p) => p.origin));
@@ -21,6 +22,7 @@ const byCat = CATEGORIES.map((c) => ({
   list: items.filter((p) => p.category === c.slug),
 })).filter((g) => g.list.length > 0);
 
+const guide = GUIDES[origin.slug] || [];
 const path = `/origins/${origin.slug}`;
 const schemaJson = graph([
   breadcrumb([
@@ -49,6 +51,20 @@ const schemaJson = graph([
 
   <section>
     <div class="wrap">
+      {guide.length > 0 && (
+        <div class="origin-guide" style="margin-bottom:40px;max-width:820px;line-height:2">
+          <h2 class="sec-title" style="font-size:1.35rem">عن أحجار {origin.name}</h2>
+          {guide.map((t) => <p>{t}</p>)}
+          <h2 class="sec-title" style="font-size:1.2rem">كيف تختار الحجر المناسب؟</h2>
+          <p>
+            عند اختيار حجر {origin.name} حدد أولاً مكان الاستخدام: أرضيات داخلية، واجهة خارجية، أسطح مطابخ أو حمامات. ثم اختر
+            التشطيب (مصقول، مطفي، مجلي، بوش همر) حسب الانزلاق والمظهر، وراجع السماكة والمقاس. الكمية الكبيرة تُطلب من دفعة واحدة حتى
+            لا يختلف اللون. نوفر لك في ديارنا الحديثة التوريد والتركيب في المدينة المنورة والرياض.
+          </p>
+          <p>اطلب عرض سعر مناسب لمشروعك وسنرد عليك بالتفاصيل والعينات المتاحة.</p>
+        </div>
+      )}
+
       {
         byCat.map((g) => (
           <div style="margin-bottom:40px">
