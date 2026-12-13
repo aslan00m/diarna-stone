@@ -45,6 +45,7 @@ const schemaJson = graph([
     description: post.excerpt,
     path,
     datePublished: post.date,
+    dateModified: post.dateModified,
     image: post.image,
     section: post.category,
     wordCount: words,
@@ -143,6 +144,12 @@ const schemaJson = graph([
                   </tbody>
                 </table>
               </div>
+            )}
+
+            {s.links?.length > 0 && (
+              <ul class="bullets" aria-label="مصادر الأسعار">
+                {s.links.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
+              </ul>
             )}
 
             {s.steps?.length > 0 && (

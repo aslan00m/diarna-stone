@@ -28,11 +28,11 @@ export const BLOG_AI_IMAGES = [
     slug: 'hashemite-stone-facade-villa',
     file: '/images/blog-ai/hashemite-stone-facade-villa.jpg',
     scene:
-      'فني يراجع استقامة واجهة فيلا سعودية مكسوة بأحجار هاشمية كريمية دافئة بميزان ماء عند الغروب',
+      'صورة توضيحية مولدة لواجهة فيلا بحجر كريمي وفني يفحص استواءه بميزان ماء',
     prompt:
       'Editorial architectural photograph of a modern Saudi villa facade clad in warm cream and honey-yellow Hashemite (Jordanian) natural stone blocks with precise masonry joints, a stonemason gloved hand checking joint alignment with a spirit level in the foreground, soft late-afternoon light, clean professional composition, no text, no watermark',
     topics: [
-      'حجر هاشمي, حجر أردني, واجهات, أسعار, تركيب, فيلا',
+      'حجر كريمي, واجهات, فحص استواء, فيلا',
     ],
     usedBy: ['hashemite-stone-saudi-prices'],
   },
