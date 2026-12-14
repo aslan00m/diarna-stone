@@ -25,6 +25,14 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    slug: 'stacked-stone-tv-wall',
+    file: '/images/blog-ai/stacked-stone-tv-wall.jpg',
+    scene: 'صورة توضيحية مولدة لتلفزيون معلق على جدار داخلي مكسو بشرائح حجر طبيعية بدرجات البيج والرمادي',
+    prompt: 'Interior editorial architecture photo of a flat-screen television against an ivory and gray natural stacked-stone strip wall, with walnut console and soft side light in a modern Medina living room.',
+    topics: ['شرائح الحجر', 'تلفزيون', 'كسوة جدار'],
+    usedBy: ['stacked-stone-tv-wall-saudi-prices'],
+  },
+  {
     slug: 'hashemite-stone-facade-villa',
     file: '/images/blog-ai/hashemite-stone-facade-villa.jpg',
     scene:
