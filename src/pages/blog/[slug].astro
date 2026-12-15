@@ -193,6 +193,10 @@ const schemaJson = graph([
         <div class="post-cta">
           <h3>محتاج مساعدة في اختيار الخامة؟</h3>
           <p>فريقنا يراجع استخدامك ويقترح الأنسب ضمن ميزانيتك.</p>
+          <div class="article-contact" id="deyarna-article-contact" aria-label="تواصل مع ديارنا">
+            <a href="tel:+966536089153" class="btn" aria-label="اتصل بديارنا على 0536089153">اتصل الآن <bdi dir="ltr">0536089153</bdi></a>
+            <a href="https://wa.me/966536089153" class="btn article-whatsapp">راسلنا على واتساب</a>
+          </div>
           <a href={url('/contact')} class="btn">تحدث مع مختص</a>
           <a href={url('/consulting')} class="btn ghost">استشارة مجانية</a>
         </div>
@@ -236,3 +240,10 @@ const schemaJson = graph([
     update();
   }
 </script>
+
+<style>
+  .article-contact { display:flex; flex-wrap:wrap; gap:10px; margin:0 0 12px; scroll-margin-top:90px; }
+  .article-contact .btn { min-height:44px; display:inline-flex; align-items:center; justify-content:center; gap:6px; }
+  .article-contact .article-whatsapp { background:#176447; border-color:#176447; color:#fff; }
+  .article-contact .article-whatsapp:hover { background:#114f39; border-color:#114f39; }
+</style>
