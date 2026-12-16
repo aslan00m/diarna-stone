@@ -25,6 +25,14 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    slug: 'stone-villa-fence',
+    file: '/images/blog-ai/stone-villa-fence.jpg',
+    scene: 'صورة توضيحية مولّدة لسور فيلا مكسو بحجر طبيعي كريمي وبوابة معدنية سوداء',
+    prompt: 'Editorial architecture photograph of a Saudi villa boundary wall clad in warm cream Riyadh limestone with neat horizontal courses, a black metal gate section in the middle, clean paved sidewalk in front, soft morning light, a few desert shrubs along the base, modern residential street in Medina, realistic professional photo, no people, no text.',
+    topics: ['سور فيلا', 'حجر الرياض', 'كسوة سور'],
+    usedBy: ['stone-villa-fence-cost-saudi'],
+  },
+  {
     slug: 'stacked-stone-tv-wall',
     file: '/images/blog-ai/stacked-stone-tv-wall.jpg',
     scene: 'صورة توضيحية مولدة لتلفزيون معلق على جدار داخلي مكسو بشرائح حجر طبيعية بدرجات البيج والرمادي',
