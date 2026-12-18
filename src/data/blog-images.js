@@ -25,6 +25,14 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    slug: 'stone-pebbles-garden-bed',
+    file: '/images/blog-ai/stone-pebbles-garden-bed.jpg',
+    scene: 'صورة توضيحية مولّدة لحوض نباتات مغطى بحصى أبيض مستدير تفصله حافة معدنية عن ممر مرصوف',
+    prompt: 'Photorealistic editorial Saudi residential landscape detail, low view of a planted bed covered in rounded white river pebbles, dark metal edging separating loose stones from stable beige stone pavers, olive and desert ornamental plants, cream courtyard wall, gentle sunlight, no lettering.',
+    topics: ['حصى الزينة', 'أحواض الزرع', 'حافة الممر'],
+    usedBy: ['garden-pebbles-bag-cost-saudi'],
+  },
+  {
     slug: 'stone-villa-fence',
     file: '/images/blog-ai/stone-villa-fence.jpg',
     scene: 'صورة توضيحية مولّدة لسور فيلا مكسو بحجر طبيعي كريمي وبوابة معدنية سوداء',
