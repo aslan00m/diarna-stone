@@ -25,6 +25,14 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    slug: 'marble-mosaic-vanity',
+    file: '/images/blog-ai/marble-mosaic-vanity.jpg',
+    scene: 'صورة توضيحية مولّدة لجدار مغسلة مكسو بفسيفساء رخامية بنية مع خلاط نحاسي وحوض أبيض',
+    prompt: 'Architecture magazine detail of a contemporary Saudi powder room, dark brown natural marble square mosaic splashback with cream veining, brushed brass wall faucet and white ceramic basin, soft daylight and warm ivory plaster, no text or branding.',
+    topics: ['موزاييك', 'فسيفساء رخامية', 'جدار المغسلة'],
+    usedBy: ['stone-mosaic-vanity-wall-saudi'],
+  },
+  {
     slug: 'stone-pebbles-garden-bed',
     file: '/images/blog-ai/stone-pebbles-garden-bed.jpg',
     scene: 'صورة توضيحية مولّدة لحوض نباتات مغطى بحصى أبيض مستدير تفصله حافة معدنية عن ممر مرصوف',
