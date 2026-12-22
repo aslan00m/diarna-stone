@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "doorway-marble-threshold",
+    "file": "/images/blog-ai/doorway-marble-threshold.jpg",
+    "scene": "صورة توضيحية مولدة لعتبة رخام بيج تفصل بين البلاط والأرضية الخشبية عند باب داخلي",
+    "prompt": "Low angle editorial interior photo of cream marble threshold across a Saudi home doorway, between tile and wood floors, no branding.",
+    "topics": [
+      "عتبة رخام",
+      "باب داخلي",
+      "فرق منسوب"
+    ],
+    "usedBy": [
+      "marble-door-threshold-saudi-cost"
+    ]
+  },
+  {
     slug: 'marble-mosaic-vanity',
     file: '/images/blog-ai/marble-mosaic-vanity.jpg',
     scene: 'صورة توضيحية مولّدة لجدار مغسلة مكسو بفسيفساء رخامية بنية مع خلاط نحاسي وحوض أبيض',
