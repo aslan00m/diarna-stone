@@ -25,6 +25,21 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "garden-stone-waterfall",
+    "file": "/images/blog-ai/garden-stone-waterfall.jpg",
+    "scene": "صورة توضيحية مولدة لشلال حديقة جاهز بملمس صخري داكن وإطار إضاءة دافئ يصب في قاعدة ماء داخل فناء فيلا سعودي بأرض حجرية كريمية",
+    "prompt": "Photorealistic editorial architecture photograph of a ready-made artificial-stone garden waterfall about two metres tall in a Saudi villa courtyard: dark grey textured rock face with a slim warm LED strip frame, water sheeting into a rectangular dark basin, cream limestone paving around it, olive tree and a few desert ornamental plants, low cream villa wall behind, warm late-afternoon light, sharp detail, no people, no text, no watermark, no logos",
+    "topics": [
+      "شلال",
+      "نافورة",
+      "حديقة",
+      "فايبر حجري"
+    ],
+    "usedBy": [
+      "garden-stone-waterfall-cost-saudi"
+    ]
+  },
+  {
     "slug": "doorway-marble-threshold",
     "file": "/images/blog-ai/doorway-marble-threshold.jpg",
     "scene": "صورة توضيحية مولدة لعتبة رخام بيج تفصل بين البلاط والأرضية الخشبية عند باب داخلي",
