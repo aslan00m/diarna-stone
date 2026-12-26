@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "flexible-stone-sheets-saudi",
+    "file": "/images/blog-ai/flexible-stone-sheets-saudi.jpg",
+    "scene": "صورة توضيحية مولدة لعينتين على طاولة: صفيحة رقيقة رمادية بملمس صخري ولوح بيج بمظهر الترافرتين",
+    "prompt": "Editorial photograph of a partly curled slate veneer with visible mesh backing beside a beige travertine-look sheet on a workbench in a Saudi design studio. Diffuse daylight, no people or text.",
+    "topics": [
+      "الحجر المرن",
+      "قشرة",
+      "صفائح طينية"
+    ],
+    "usedBy": [
+      "flexible-stone-sheets-saudi-prices"
+    ]
+  },
+  {
     "slug": "garden-stone-waterfall",
     "file": "/images/blog-ai/garden-stone-waterfall.jpg",
     "scene": "صورة توضيحية مولدة لشلال حديقة جاهز بملمس صخري داكن وإطار إضاءة دافئ يصب في قاعدة ماء داخل فناء فيلا سعودي بأرض حجرية كريمية",
