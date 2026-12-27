@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "courtyard-stone-paving-saudi",
+    "file": "/images/blog-ai/courtyard-stone-paving-saudi.jpg",
+    "scene": "صورة توضيحية مولدة لفناء فيلا سعودي مرصوف بألواح حجر جيري كريمي مع شريط حجر داكن يحدد المحيط",
+    "prompt": "Editorial architecture photograph of a Saudi villa courtyard paved with natural cream limestone slabs in a regular grid, a darker stone border course framing the paving, a low cream wall and an olive tree at the edge, warm late-afternoon light, clean joints, no people, no text, no logos.",
+    "topics": [
+      "أرضيات الحوش",
+      "حجر طبيعي",
+      "رصف"
+    ],
+    "usedBy": [
+      "courtyard-stone-paving-saudi"
+    ]
+  },
+  {
     "slug": "terrazzo-tiles-saudi",
     "file": "/images/blog-ai/terrazzo-tiles-saudi.jpg",
     "scene": "صورة توضيحية مولدة لبلاط تيرازو جاهز بكسر رخام ظاهر داخل الجسم، مع عينتين وقطعة مقلوبة تُظهر الحافة في فناء سعودي",
