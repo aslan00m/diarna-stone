@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-thickness-samples",
+    "file": "/images/blog-ai/stone-thickness-samples.jpg",
+    "scene": "صورة توضيحية مولدة لثلاث شرائح حجر طبيعي بسماكات مختلفة تقف على طاولة عمل وتُظهر حواف القص",
+    "prompt": "Editorial studio photograph of three natural stone slabs standing upright side by side on a workbench, showing cut edges of increasing thickness from about two to four centimetres, cream limestone and grey basalt tones, soft directional light, shallow depth of field, no people, no text, no logos.",
+    "topics": [
+      "سماكة الحجر",
+      "مقاسات",
+      "تركيب"
+    ],
+    "usedBy": [
+      "stone-thickness-guide-saudi"
+    ]
+  },
+  {
     "slug": "courtyard-stone-paving-saudi",
     "file": "/images/blog-ai/courtyard-stone-paving-saudi.jpg",
     "scene": "صورة توضيحية مولدة لفناء فيلا سعودي مرصوف بألواح حجر جيري كريمي مع شريط حجر داكن يحدد المحيط",
