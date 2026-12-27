@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "terrazzo-tiles-saudi",
+    "file": "/images/blog-ai/terrazzo-tiles-saudi.jpg",
+    "scene": "صورة توضيحية مولدة لبلاط تيرازو جاهز بكسر رخام ظاهر داخل الجسم، مع عينتين وقطعة مقلوبة تُظهر الحافة في فناء سعودي",
+    "prompt": "Professional architecture editorial photograph in a bright Saudi residential courtyard, close view of genuine cement terrazzo floor tiles with natural marble chips through a warm cream matrix, subtle grid of tight joints. Two loose square samples and one cross-section edge neatly placed on the floor near the center with terrazzo granules visible through the edge, softly lit by daylight. Modern sand-tone walls in background, no text, no people, no flags, no logos.",
+    "topics": [
+      "تيرازو",
+      "بلاط تيرازو",
+      "أرضيات"
+    ],
+    "usedBy": [
+      "terrazzo-tiles-prices-saudi"
+    ]
+  },
+  {
     "slug": "flexible-stone-sheets-saudi",
     "file": "/images/blog-ai/flexible-stone-sheets-saudi.jpg",
     "scene": "صورة توضيحية مولدة لعينتين على طاولة: صفيحة رقيقة رمادية بملمس صخري ولوح بيج بمظهر الترافرتين",
