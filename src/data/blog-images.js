@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "bathroom-stone-medina",
+    "file": "/images/blog-ai/bathroom-stone-medina.jpg",
+    "scene": "صورة توضيحية مولدة لجدار مغسلة في حمام حديث مكسو بألواح حجر طبيعي بعروق ظاهرة مع رف حجري ومرآة",
+    "prompt": "Editorial interior photograph of a modern Saudi bathroom vanity wall clad in large natural stone tiles with visible veining, a stone shelf and a mirror above, matte honed finish, warm neutral lighting, a floor drain detail at the bottom of the frame, no people, no text, no logos.",
+    "topics": [
+      "حمامات",
+      "حجر طبيعي",
+      "مقاومة الماء"
+    ],
+    "usedBy": [
+      "bathroom-stone-guide-saudi"
+    ]
+  },
+  {
     "slug": "stone-thickness-samples",
     "file": "/images/blog-ai/stone-thickness-samples.jpg",
     "scene": "صورة توضيحية مولدة لثلاث شرائح حجر طبيعي بسماكات مختلفة تقف على طاولة عمل وتُظهر حواف القص",
