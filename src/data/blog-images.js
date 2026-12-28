@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-column-cladding",
+    "file": "/images/blog-ai/stone-column-cladding.jpg",
+    "scene": "صورة توضيحية مولدة لمدخل فيلا سعودية بعمودين مكسوين بحجر طبيعي كريمي بفواصل منتظمة وقاعدة حجرية داكنة",
+    "prompt": "Editorial architecture photograph of a Saudi villa entrance with two square columns clad in cream natural stone tiles with visible joints and a thin darker stone base, warm daylight, clean landscaping at the bottom of the frame, no people, no text, no logos.",
+    "topics": [
+      "أعمدة",
+      "تكسية",
+      "حجر طبيعي"
+    ],
+    "usedBy": [
+      "stone-column-cladding-cost"
+    ]
+  },
+  {
     "slug": "marble-staircase-saudi",
     "file": "/images/blog-ai/marble-staircase-saudi.jpg",
     "scene": "صورة توضيحية مولدة لدرج فيلا حديث مكسو بالرخام الكريمي مع نائمة رخامية وحافة مستقيمة ودرابزين معدني بسيط",
