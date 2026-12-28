@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "marble-staircase-saudi",
+    "file": "/images/blog-ai/marble-staircase-saudi.jpg",
+    "scene": "صورة توضيحية مولدة لدرج فيلا حديث مكسو بالرخام الكريمي مع نائمة رخامية وحافة مستقيمة ودرابزين معدني بسيط",
+    "prompt": "Editorial interior photograph of a modern villa staircase clad in cream marble treads with a slim stone riser and a simple metal handrail, daylight from a side window, clean joints, no people, no text, no logos.",
+    "topics": [
+      "درج",
+      "رخام",
+      "عدد الدرجات"
+    ],
+    "usedBy": [
+      "marble-staircase-cost-saudi"
+    ]
+  },
+  {
     "slug": "bathroom-stone-medina",
     "file": "/images/blog-ai/bathroom-stone-medina.jpg",
     "scene": "صورة توضيحية مولدة لجدار مغسلة في حمام حديث مكسو بألواح حجر طبيعي بعروق ظاهرة مع رف حجري ومرآة",
