@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "villa-facade-budget",
+    "file": "/images/blog-ai/villa-facade-budget.jpg",
+    "scene": "صورة توضيحية مولدة لواجهة فيلا سعودية حديثة مكسوة بحجر طبيعي بيج بفواصل رأسية منتظمة وظل نخلة على الجدار",
+    "prompt": "Editorial architecture photograph of a modern Saudi villa facade partly clad in beige natural stone with a clean vertical joint pattern, scaffolding-free view, palm shadow on the wall, daylight, no people, no text, no logos.",
+    "topics": [
+      "واجهة فيلا",
+      "ميزانية",
+      "حجر طبيعي"
+    ],
+    "usedBy": [
+      "villa-facade-stone-budget-300m"
+    ]
+  },
+  {
     "slug": "stone-shopfront-saudi",
     "file": "/images/blog-ai/stone-shopfront-saudi.jpg",
     "scene": "صورة توضيحية مولدة لواجهة محل تجاري حديث في شارع سعودي مكسوة بألواح حجر طبيعي بيج حول واجهة زجاجية كبيرة",
