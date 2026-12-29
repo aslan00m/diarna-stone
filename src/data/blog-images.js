@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "basalt-outdoor-floor",
+    "file": "/images/blog-ai/basalt-outdoor-floor.jpg",
+    "scene": "صورة توضيحية مولدة لممر خارجي في فيلا سعودية مرصوف بألواح بازلت رمادية داكنة مقابل جدار حجري كريمي",
+    "prompt": "Editorial photograph of a Saudi villa outdoor walkway paved with dark grey basalt slabs in a regular pattern, contrasting with cream limestone wall cladding, clean joints, daylight, a small drain channel visible at the edge, no people, no text, no logos.",
+    "topics": [
+      "بازلت",
+      "أرضيات خارجية",
+      "ممرات"
+    ],
+    "usedBy": [
+      "basalt-outdoor-flooring-saudi"
+    ]
+  },
+  {
     "slug": "stone-column-cladding",
     "file": "/images/blog-ai/stone-column-cladding.jpg",
     "scene": "صورة توضيحية مولدة لمدخل فيلا سعودية بعمودين مكسوين بحجر طبيعي كريمي بفواصل منتظمة وقاعدة حجرية داكنة",
