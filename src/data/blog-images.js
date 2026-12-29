@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-shopfront-saudi",
+    "file": "/images/blog-ai/stone-shopfront-saudi.jpg",
+    "scene": "صورة توضيحية مولدة لواجهة محل تجاري حديث في شارع سعودي مكسوة بألواح حجر طبيعي بيج حول واجهة زجاجية كبيرة",
+    "prompt": "Editorial photograph of a modern retail shopfront in a Saudi city street clad in warm beige natural stone panels around a large glass window and dark signage band, clean pavement in front, daylight, no people, no text, no logos.",
+    "topics": [
+      "واجهة محل",
+      "حجر تجاري",
+      "تكسية"
+    ],
+    "usedBy": [
+      "stone-shopfront-cost-saudi"
+    ]
+  },
+  {
     "slug": "basalt-outdoor-floor",
     "file": "/images/blog-ai/basalt-outdoor-floor.jpg",
     "scene": "صورة توضيحية مولدة لممر خارجي في فيلا سعودية مرصوف بألواح بازلت رمادية داكنة مقابل جدار حجري كريمي",
