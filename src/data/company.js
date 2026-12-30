@@ -3,6 +3,7 @@ export const COMPANY = {
   name: 'شركة ديارنا الحديثة',
   tagline: 'تجارة الرخام والحجر الطبيعي وتركيب الواجهات والأرضيات',
   phone: '0536089153',
+  phoneE164: '+966536089153',
   whatsapp: '966536089153',
   email: 'info@diarna.sa',
   city: 'الرياض، المملكة العربية السعودية',
@@ -13,7 +14,7 @@ export const COMPANY = {
 
 // روابط التواصل
 export const LINKS = {
-  phone: `tel:+${COMPANY.phone}`,
+  phone: `tel:${COMPANY.phoneE164}`,
   whatsappNumber: COMPANY.whatsapp,
   whatsapp: `https://wa.me/${COMPANY.whatsapp}?text=${encodeURIComponent('مرحباً، أود الاستفسار عن أسعار الحجر')}`,
 };
