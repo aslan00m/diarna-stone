@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-window-frames",
+    "file": "/images/blog-ai/stone-window-frames.jpg",
+    "scene": "صورة توضيحية مولدة لواجهة فيلا سعودية بحجر بيج ونافذة يحيط بها إطار حجري بارز بعتب بارز",
+    "prompt": "Editorial architecture photograph of a modern Saudi villa facade in beige natural stone, showing a large window framed by a projecting carved stone surround with a protruding sill, clean joints, palm shadow, warm daylight, no people, no text, no logos.",
+    "topics": [
+      "إطار نافذة",
+      "حجر",
+      "واجهة"
+    ],
+    "usedBy": [
+      "stone-window-surrounds-cost-saudi"
+    ]
+  },
+  {
     "slug": "outdoor-kitchen-stone",
     "file": "/images/blog-ai/outdoor-kitchen-stone.jpg",
     "scene": "صورة توضيحية مولدة لمطبخ خارجي في حوش فيلا سعودية بسطح حجر داكن وشواية مدمجة وجدار مكسو بحجر بيج",
