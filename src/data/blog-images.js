@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-retaining-wall",
+    "file": "/images/blog-ai/stone-retaining-wall.jpg",
+    "scene": "صورة توضيحية مولدة لجدار ساند منخفض مكسو بحجر بيج في حوش فيلا سعودية مع غطاء حجري مسطح",
+    "prompt": "Editorial architecture photograph of a low garden retaining wall clad in beige natural stone blocks in a modern Saudi villa courtyard, wall about two metres high with a flat stone coping, sandy soil and young palm planting behind, clean horizontal joints, warm late-afternoon light, no people, no text, no logos.",
+    "topics": [
+      "جدار ساند",
+      "حجر",
+      "حوش"
+    ],
+    "usedBy": [
+      "stone-retaining-wall-cost-saudi"
+    ]
+  },
+  {
     "slug": "stone-window-frames",
     "file": "/images/blog-ai/stone-window-frames.jpg",
     "scene": "صورة توضيحية مولدة لواجهة فيلا سعودية بحجر بيج ونافذة يحيط بها إطار حجري بارز بعتب بارز",
