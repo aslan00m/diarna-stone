@@ -25,6 +25,21 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "outdoor-kitchen-stone",
+    "file": "/images/blog-ai/outdoor-kitchen-stone.jpg",
+    "scene": "صورة توضيحية مولدة لمطبخ خارجي في حوش فيلا سعودية بسطح حجر داكن وشواية مدمجة وجدار مكسو بحجر بيج",
+    "prompt": "Editorial architecture photograph of an outdoor courtyard kitchen at a modern Saudi villa: a built-in polished dark basalt stone counter with a stainless steel built-in grill, warm beige natural stone cladding on the wall behind, simple clay pots with herbs at the edge, soft late-afternoon daylight, shallow depth of field, no people, no text, no logos.",
+    "topics": [
+      "مطبخ خارجي",
+      "حوش",
+      "شواية",
+      "حجر طبيعي"
+    ],
+    "usedBy": [
+      "outdoor-kitchen-stone-cost-saudi"
+    ]
+  },
+  {
     "slug": "villa-facade-budget",
     "file": "/images/blog-ai/villa-facade-budget.jpg",
     "scene": "صورة توضيحية مولدة لواجهة فيلا سعودية حديثة مكسوة بحجر طبيعي بيج بفواصل رأسية منتظمة وظل نخلة على الجدار",
