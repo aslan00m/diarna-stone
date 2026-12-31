@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "facade-installation-schedule",
+    "file": "/images/blog-ai/facade-installation-schedule.jpg",
+    "scene": "صورة من مشروع حقيقي لواجهة مبنى أثناء تكسيتها بالحجر الأبيض على سقالة معدنية",
+    "prompt": "Project photograph of a villa facade under natural stone cladding on steel scaffolding, workers on the scaffold, cut stone panels stacked on the ground, daylight.",
+    "topics": [
+      "تركيب الحجر",
+      "سقالة",
+      "واجهة"
+    ],
+    "usedBy": [
+      "stone-facade-installation-schedule-cost"
+    ]
+  },
+  {
     "slug": "stone-entrance-columns",
     "file": "/images/blog-ai/stone-entrance-columns.jpg",
     "scene": "صورة توضيحية مولدة لمدخل فيلا سعودية بعمودين مكسوين بالحجر البيج وتاجين منقوشين وكورنيش علوي",
