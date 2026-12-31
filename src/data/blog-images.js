@@ -402,7 +402,7 @@ export const BLOG_AI_IMAGES = [
     topics: [
       'سعر الحجر, عرض سعر رخام, مقارنة عروض, المدينة المنورة, تكلفة الحجر',
     ],
-    usedBy: [''],
+    usedBy: ['stone-quantity-waste-calculation'],
   },
   {
     slug: 'buying-natural-stone-checklist',
