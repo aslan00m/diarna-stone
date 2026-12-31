@@ -25,6 +25,20 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-entrance-columns",
+    "file": "/images/blog-ai/stone-entrance-columns.jpg",
+    "scene": "صورة توضيحية مولدة لمدخل فيلا سعودية بعمودين مكسوين بالحجر البيج وتاجين منقوشين وكورنيش علوي",
+    "prompt": "Editorial architecture photograph of a modern Saudi villa entrance in beige natural stone: two stone-clad columns with simple carved capitals framing a tall dark wooden door, a projecting stone cornice above, clean pavement, warm morning light, no people, no text, no logos.",
+    "topics": [
+      "مدخل فيلا",
+      "أعمدة حجرية",
+      "واجهة"
+    ],
+    "usedBy": [
+      "stone-villa-entrance-columns-cost"
+    ]
+  },
+  {
     "slug": "stone-retaining-wall",
     "file": "/images/blog-ai/stone-retaining-wall.jpg",
     "scene": "صورة توضيحية مولدة لجدار ساند منخفض مكسو بحجر بيج في حوش فيلا سعودية مع غطاء حجري مسطح",
