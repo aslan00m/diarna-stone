@@ -422,7 +422,7 @@ export const BLOG_AI_IMAGES = [
     topics: [
       'شراء الحجر, عيّنة رخام, معرض حجر, المدينة المنورة, سماكة الألواح',
     ],
-    usedBy: [''],
+    usedBy: ['stone-wholesale-vs-retail-pricing'],
   },
   {
     slug: 'calacatta-marble-guide',
