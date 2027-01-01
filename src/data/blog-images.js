@@ -921,7 +921,7 @@ export const BLOG_AI_IMAGES = [
       'عينات',
       'مقاسات',
     ],
-    usedBy: [''],
+    usedBy: ['stone-shop-facade-cost'],
   },
   {
     slug: 's3-2026-10-22-stone-giallo-siena-marble',
