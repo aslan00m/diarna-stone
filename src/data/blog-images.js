@@ -25,6 +25,14 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-contractor-contract",
+    "file": "/images/blog-ai/stone-contractor-contract.jpg",
+    "scene": "مقاول يسلم عقداً مطبوعاً لمهندس موقع أمام واجهة فيلا مكسوة بالحجر الطبيعي مع ألواح حجر مكدسة",
+    "prompt": "Editorial documentary photograph: a Saudi contractor in a white thobe handing a printed contract on a clipboard to a site engineer wearing a beige hard hat, standing in front of a villa facade partly clad in beige natural stone with visible joints, stacked stone slabs and a wooden trestle nearby, warm late-morning light, shallow depth of field, no text, no logos, no watermark",
+    "topics": ["مقاول حجر", "عقد", "دفعات", "ضمان"],
+    "usedBy": ["stone-contractor-contract-terms"]
+  },
+  {
     "slug": "facade-installation-schedule",
     "file": "/images/blog-ai/facade-installation-schedule.jpg",
     "scene": "صورة من مشروع حقيقي لواجهة مبنى أثناء تكسيتها بالحجر الأبيض على سقالة معدنية",
