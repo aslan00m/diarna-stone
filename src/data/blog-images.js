@@ -30,7 +30,7 @@ export const BLOG_AI_IMAGES = [
     "scene": "مهندس موقع يفحص لوح حجر على واجهة مكسوة حديثاً بطرق المطرقة مع مقاول يشاهد",
     "prompt": "Editorial documentary photograph: a Saudi site engineer in a beige hard hat and a contractor in a white thobe inspecting a freshly clad natural stone villa facade, the engineer tapping a stone slab with the handle of a small hammer and marking a joint with a pencil, beige limestone wall with clean horizontal joints, bright morning light, no text, no logos, no watermark",
     "topics": ["فحص التركيب", "تسليم", "عيوب", "استلام"],
-    "usedBy": []
+    "usedBy": ["stone-installation-handover-checklist"]
   },
   {
     "slug": "stone-contractor-contract",
