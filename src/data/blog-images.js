@@ -25,6 +25,14 @@ export const BLOG_AI_DIR = '/images/blog-ai/';
 
 export const BLOG_AI_IMAGES = [
   {
+    "slug": "stone-handover-inspection",
+    "file": "/images/blog-ai/stone-handover-inspection.jpg",
+    "scene": "مهندس موقع يفحص لوح حجر على واجهة مكسوة حديثاً بطرق المطرقة مع مقاول يشاهد",
+    "prompt": "Editorial documentary photograph: a Saudi site engineer in a beige hard hat and a contractor in a white thobe inspecting a freshly clad natural stone villa facade, the engineer tapping a stone slab with the handle of a small hammer and marking a joint with a pencil, beige limestone wall with clean horizontal joints, bright morning light, no text, no logos, no watermark",
+    "topics": ["فحص التركيب", "تسليم", "عيوب", "استلام"],
+    "usedBy": []
+  },
+  {
     "slug": "stone-contractor-contract",
     "file": "/images/blog-ai/stone-contractor-contract.jpg",
     "scene": "مقاول يسلم عقداً مطبوعاً لمهندس موقع أمام واجهة فيلا مكسوة بالحجر الطبيعي مع ألواح حجر مكدسة",
@@ -566,7 +574,7 @@ export const BLOG_AI_IMAGES = [
     topics: [
       'تكلفة واجهات الحجر, سماكة الحجر, قطع الحجر, ميزانية الواجهة, المدينة المنورة',
     ],
-    usedBy: [''],
+    usedBy: ['stone-prices-january-2027-changes'],
   },
   {
     slug: 'natural-marble-washbasins',
